@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Roundew · Sign-up privacy</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#fffaf3">
+<link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/logo/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..700,0..100,0..1&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<style>
+  /* Waitlist: text and form beside a full-height dew photo. Content capped at 1440px like the store. */
+  .wl { min-height: 100svh; max-width: 1440px; margin: 0 auto; padding: var(--gut); display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: stretch; }
+  .wl-text { display: flex; flex-direction: column; justify-content: center; gap: 32px; padding: 32px 0; max-width: 620px; }
+  .wl-mark { width: 200px; height: auto; }
+  .wl h1 { font-size: var(--s5); }
+  .wl .lede { font-size: var(--s3); color: var(--muted); max-width: 30ch; }
+  .wl-form { display: flex; gap: 12px; flex-wrap: wrap; }
+  .wl-form input { flex: 1 1 260px; height: 52px; border-radius: 14px; border: 2px solid var(--ink); background: #fff; padding: 0 18px; font: 400 17px var(--type); color: var(--ink); } /* taste-skill-ignore: form field outline */
+  .wl-form input::placeholder { color: #9a948b; }
+  .wl-form .btn { flex: 0 0 auto; }
+  .wl-note { font: 400 14px/1.5 var(--type); color: var(--muted); margin-top: -16px; }
+  .wl-msg { font: 700 15px/1.5 var(--type); min-height: 1.5em; margin-top: -16px; }
+  .wl-msg:empty { display: none; }
+  .wl-msg.ok { color: #3a7d2c; } .wl-msg.err { color: #b1462a; }
+  .wl-photo { border-radius: var(--r); overflow: hidden; background: #6f9b4f; }
+  .wl-photo img { width: 100%; height: 100%; object-fit: cover; }
+  .wl-foot { font: 400 13px var(--type); color: var(--muted); }
+  .wl-foot a { color: inherit; }
+  @media (max-width: 900px) {
+    .wl { grid-template-columns: 1fr; gap: 24px; min-height: 0; }
+    .wl-photo { order: -1; height: 34svh; }
+    .wl-text { padding: 0 0 16px; gap: 24px; }
+    .wl-mark { width: 150px; }
+    .wl-form .btn { flex: 1 1 100%; }
+    .wl-note, .wl-msg { margin-top: -8px; }
+  }
+  .pv { max-width: 960px; margin: 0 auto; padding: 48px var(--gut) 64px; }
+  .pv h1 { font-size: var(--s4); margin: 32px 0 8px; } .pv h2 { font-size: var(--s3); margin: 32px 0 8px; }
+  .pv p, .pv li { margin: 0 0 8px; } .pv ul { padding-left: 20px; }
+</style>
+</head>
+<body>
+<main class="pv" id="main">
+  <a href="index.html"><img class="wl-mark" src="assets/logo/roundew-wordmark.svg" alt="Roundew, back to sign-up" width="6874" height="1530"></a>
+  <h1>Sign-up privacy</h1>
+  <p class="wl-note" style="margin:0">Last updated 3 December 2026</p>
+  <p>This explains what happens to your email address when you join the Roundew launch list. Questions go to <span class="type">hello@roundew.com</span>.</p>
+  <h2>What we collect</h2>
+  <p>Only the email address you type in. Like every website, our hosting provider also receives your IP address, browser type and the pages you request, in its server logs. We do not use advertising cookies or tracking pixels.</p>
+  <h2>How we use it</h2>
+  <ul><li>To email you when the shop opens.</li><li>To send the odd update before and after launch. Every email has an unsubscribe link.</li></ul>
+  <h2>Who we share it with</h2>
+  <p>Only the service providers that store the list and send the emails for us: our hosting and database provider, and the email provider we use for the launch email. We do not sell your email address or share it for advertising.</p>
+  <h2>How long we keep it</h2>
+  <p>Until you unsubscribe or ask us to delete it.</p>
+  <h2>Your rights</h2>
+  <p>You can ask us what we hold about you, or to correct or delete it, by emailing <span class="type">hello@roundew.com</span> from the address you signed up with. We will answer within 45 days.</p>
+  <h2>Children</h2>
+  <p>The list is not meant for children under 13, and we do not knowingly collect their information.</p>
+  <p style="margin-top:32px"><a class="text-link" href="index.html">Back to sign-up</a></p>
+</main>
+</body>
+</html>

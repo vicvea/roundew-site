@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Roundew · Opening soon</title>
+<meta name="description" content="Face, body and hair care, most of it certified natural or organic. Leave your email and we will tell you the day the shop opens.">
+<meta name="theme-color" content="#fffaf3">
+<link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/logo/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..700,0..100,0..1&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<style>
+  /* Waitlist: one calm centred column, with a faint giant ů mark behind it. */
+  .wl { min-height: 100svh; padding: var(--gut); display: grid; place-items: center; position: relative; overflow: hidden; }
+  .wl-bg { position: absolute; left: 50%; top: 50%; width: min(1500px, 190vw); max-width: none; height: auto; transform: translate(-50%, -50%); opacity: .035; pointer-events: none; }
+  .wl-text { position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 32px; max-width: 720px; padding: 48px 0; }
+  .wl-mark { width: 200px; height: auto; }
+  .wl h1 { font-size: var(--s5); }
+  .wl .lede { font-size: var(--s3); color: var(--muted); max-width: 36ch; }
+  .wl-form { display: flex; gap: 12px; flex-wrap: wrap; width: min(100%, 560px); }
+  .wl-form input { flex: 1 1 260px; height: 52px; border-radius: 14px; border: 2px solid var(--ink); background: #fff; padding: 0 18px; font: 400 17px var(--type); color: var(--ink); } /* taste-skill-ignore: form field outline */
+  .wl-form input::placeholder { color: #9a948b; }
+  .wl-form .btn { flex: 0 0 auto; }
+  .wl-note { font: 400 14px/1.5 var(--type); color: var(--muted); margin-top: -16px; max-width: 560px; text-wrap: balance; }
+  .wl-msg { font: 700 15px/1.5 var(--type); margin-top: -16px; }
+  .wl-msg:empty { display: none; }
+  .wl-msg.ok { color: #3a7d2c; } .wl-msg.err { color: #b1462a; }
+  .wl-foot { font: 400 13px var(--type); color: var(--muted); }
+  @media (max-width: 900px) {
+    .wl-text { gap: 24px; padding: 32px 0; }
+    .wl-mark { width: 150px; }
+    .wl-form .btn { flex: 1 1 100%; }
+    .wl-note, .wl-msg { margin-top: -8px; }
+  }
+</style>
+</head>
+<body>
+<main class="wl" id="main">
+  <svg class="wl-bg" viewBox="-851.3 -2005.8 2730.7 2730.7" aria-hidden="true"><g transform="scale(1,-1)" fill="#1b1b1b"><path  d="M678 123V178L672 184V627Q672 660 664.0 673.5Q656 687 637 693L598 697Q577 707 568.5 719.0Q560 731 560 749Q560 769 572.5 784.0Q585 799 617 812L763 867Q802 882 823.5 887.0Q845 892 863 892Q891 892 906.0 874.5Q921 857 921 828V201Q921 163 929.0 147.0Q937 131 955 124L982 115Q1000 104 1009.5 90.5Q1019 77 1019 56Q1019 29 1003.0 14.5Q987 0 958 0H802Q741 0 709.5 33.5Q678 67 678 123ZM121 254V627Q121 660 113.0 673.5Q105 687 86 693L47 697Q26 707 17.5 719.0Q9 731 9 749Q9 769 21.5 784.0Q34 799 66 812L212 867Q251 882 272.5 887.0Q294 892 312 892Q340 892 355.0 874.5Q370 857 370 828V318Q370 241 403.5 201.0Q437 161 493 161Q533 161 576.0 181.0Q619 201 666 246L697 276L749 211L710 170Q609 66 523.0 21.0Q437 -24 356 -24Q250 -24 185.5 49.5Q121 123 121 254ZM521 946Q439 946 382.5 995.0Q326 1044 326 1126Q326 1209 382.5 1257.0Q439 1305 521 1305Q605 1305 661.0 1256.0Q717 1207 717 1126Q717 1045 661.0 995.5Q605 946 521 946ZM522 1219Q485 1219 460.5 1193.0Q436 1167 436 1126Q436 1086 460.5 1059.5Q485 1033 522 1033Q560 1033 583.5 1059.5Q607 1086 607 1126Q607 1166 583.5 1192.5Q560 1219 522 1219Z"/></g></svg>
+  <div class="wl-text">
+    <img class="wl-mark" src="assets/logo/roundew-wordmark.svg" alt="Roundew" width="6874" height="1530">
+    <h1>Good skincare is coming soon.</h1>
+    <p class="lede">Face, body and hair care, most of it certified natural or organic. Leave your email and we will tell you the day the shop opens.</p>
+    <form class="wl-form" id="wl-form" novalidate>
+      <label class="sr-only" for="wl-email">Email address</label>
+      <input id="wl-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@example.com" required>
+      <input class="sr-only" type="text" name="website" id="wl-website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Tell me when it opens</button>
+    </form>
+    <p class="wl-msg" id="wl-msg" role="status" aria-live="polite"></p>
+    <p class="wl-note">One email when we open, then the odd update. Unsubscribe any time. See our <a href="waitlist-privacy.html">privacy policy</a>.</p>
+    <p class="wl-foot">© Roundew</p>
+  </div>
+</main>
+<script>
+/* Where sign-ups go: the roundew-waitlist Cloudflare Worker (waitlist-worker/), which saves each email to a D1 database. */
+const WAITLIST_ENDPOINT = 'https://roundew-waitlist.roundew.workers.dev/subscribe';
+const form = document.getElementById('wl-form'), input = document.getElementById('wl-email'), msg = document.getElementById('wl-msg');
+const say = (text, cls) => { msg.textContent = text; msg.className = 'wl-msg ' + cls; };
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  const email = input.value.trim();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { say('Please enter a valid email address.', 'err'); input.focus(); return; }
+  if (!WAITLIST_ENDPOINT) { say('Preview only: sign-up is not connected to an email list yet.', 'err'); return; }
+  const btn = form.querySelector('button'); btn.disabled = true;
+  try {
+    const r = await fetch(WAITLIST_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify({ email, website: document.getElementById('wl-website').value }) });
+    if (!r.ok) throw new Error(r.status);
+    form.hidden = true; say("You're on the list. We'll email you the day we open.", 'ok');
+  } catch { say('That did not go through. Please try again.', 'err'); btn.disabled = false; }
+});
+</script>
+</body>
+</html>
